@@ -1,0 +1,16 @@
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\bin\Debug\ASMPART1DTB.exe.config
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\bin\Debug\ASMPART1DTB.exe
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\bin\Debug\ASMPART1DTB.pdb
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.csproj.AssemblyReference.cache
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.Employee_Management.resources
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.FormCustomer2.resources
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.FormLogin.resources
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.FormSaleScreen.resources
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.FormStatistics.resources
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.ProductManagement1.resources
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.Properties.Resources.resources
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.csproj.GenerateResource.cache
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.csproj.CoreCompileInputs.cache
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.exe
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.pdb
+C:\Users\nguyen quynh anh\source\repos\ASMPART1DTB\ASMPART1DTB\obj\Debug\ASMPART1DTB.exe.config
